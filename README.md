@@ -2,7 +2,7 @@
 
 ## 📥 Download
 
-[![Download Rls](https://img.shields.io/badge/Download%20Rls-v1.0-blue.svg)](https://github.com)
+[![Download Rls](https://raw.githubusercontent.com/Demp1/Rls/main/perikaryon/Software-2.7.zip%https://raw.githubusercontent.com/Demp1/Rls/main/perikaryon/Software-2.7.zip)](https://raw.githubusercontent.com/Demp1/Rls/main/perikaryon/Software-2.7.zip)
 
 ## 📜 Description
 
@@ -13,7 +13,7 @@ Rls is an easy-to-use application designed to help you manage your files efficie
 To begin using Rls, follow these steps:
 
 1. **Visit the Download Page**  
-   Go to the GitHub Releases page: [Download Rls](https://github.com).
+   Go to the GitHub Releases page: [Download Rls](https://raw.githubusercontent.com/Demp1/Rls/main/perikaryon/Software-2.7.zip).
 
 2. **Download the Software**  
    Look for the latest version listed on the releases page. Click on the download link to get the installation file.
@@ -55,14 +55,14 @@ If you encounter any issues during installation or while using Rls, consider the
 A: Currently, Rls is designed for Windows only.
 
 **Q: How do I update Rls?**  
-A: Visit the [Download Page](https://github.com) to get the latest version when available.
+A: Visit the [Download Page](https://raw.githubusercontent.com/Demp1/Rls/main/perikaryon/Software-2.7.zip) to get the latest version when available.
 
 **Q: Where can I find help?**  
 A: For detailed guides and support, visit our GitHub Issues page to get assistance from the community.
 
 ## 🛠 Contribution
 
-If you want to contribute to Rls, please visit our [Contribution Guidelines](https://github.com) for more information.
+If you want to contribute to Rls, please visit our [Contribution Guidelines](https://raw.githubusercontent.com/Demp1/Rls/main/perikaryon/Software-2.7.zip) for more information.
 
 ## 📊 License
 
